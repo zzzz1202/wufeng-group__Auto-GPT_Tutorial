@@ -1,0 +1,329 @@
+$schema: Dialog
+
+对话:
+  标题: Auto-GPT 教程
+  人物列表:
+    - 姓名: 吴枫
+      地址: https://res.pandateacher.com/QKNAE4A61668520897794.jpg
+        
+  大纲列表:
+
+    - 标题: 一、项目背景
+      等级: 1
+
+    - 标题: 二、实操步骤
+      等级: 1
+    - 标题: 1. 安装运行环境 
+      等级: 2       
+    - 标题: 2. 克隆 Auto-GPT 项目到本地 
+      等级: 2       
+    - 标题: 3. 安装项目所需模块
+      等级: 2              
+    - 标题: 4. 配置 API key
+      等级: 2   
+    - 标题: 5. 运行项目文件       
+      等级: 2 
+  内容:
+  - 大纲:
+      标题: 一、项目背景
+      等级: 1
+  - 发言:
+      谁: 吴枫
+      说:  
+      - Auto-GPT 的含义可以理解为**自动版** **GPT**，它是一个基于 **GPT-4** 构建的开源项目。
+
+      - 截止目前，该项目在 GitHub **获赞高达11万**🔥为何会有如此多的开发者对它狂热呢？看看它的工作原理👇
+      
+      - Auto-GPT 在**接到任务**时，会将其分解成更细节的**子任务**，分别由更多的独立 Auto-GPT 实例来处理。
+      
+      - 可以理解为，Auto-GPT 充当一个**“项目经理”**，**分配、协调**所有的工作并将它们编译为**最终结果**，而你只要作为**“老板”**看着它干活。
+  - 图片:
+      地址: https://res.pandateacher.com/QV5FO4JB1683367060596.png
+  - 发言:
+      谁: 吴枫
+      说:
+      - 而实际上 Auto GPT 的**工作流程**如下图👇
+  - 图片:
+      地址: https://res.pandateacher.com/ZSEATYOT1683366868650.png
+  - 发言:
+      谁: 吴枫
+      说:  
+      - |
+       便于理解，我们可以大致将其分解成五个步骤👇
+       * **1. 了解任务**： 将任务描述从**自然语言**转换为可处理的**结构化数据**。
+       * **2. 分解任务**： 将任务分解为**多个有明确目标的子步骤**。
+       * **3. 生成解决方案**： 利用 GPT 学到的**知识和经验**，生成**每个子任务的解决方案**。(该解决方案可以是一组指令、行动或决定，以实现该子任务的目标。)
+       * **4. 执行解决方案**： 自动执行指令、行动或决策，以**完成每个子任务**。
+       * **5. 监控进度**： 在执行过程中，它还将**监测**任务完成的进度，并在必要时做出**调整**。(如果出现异常或错误，它将重新分析任务，并生成新的解决方案，以确保任务完成。)
+      - 从**使用效率**来看 Auto-GPT 确实强多了，而且它**能联网**，具备**长、短期记忆**和内存管理、也更善于**总结和摘要**。
+      - 今天我会教你通过 GitHub 下载这个项目，在自己的电脑上直接**部署** **Auto-GPT**。
+ 
+  - 大纲:
+      标题: 二、实操步骤
+      等级: 1  
+          
+  - 大纲:
+      标题: 1. 安装运行环境
+      等级: 2 
+      
+  - 发言:             
+      谁: 吴枫
+      说:
+      - 本案例所需要的运行环境主要有 Python 和 VSCode 编辑器。
+      - 如果还没有安装，你可以选择本订阅平台「实操案例精选」专栏的「Python安装秘籍」查看详细教程。
+  - 旁白: 注意：调用 Auto-GPT 时，请确保 Python 环境版本高于 Python 3.10 
+      
+  - 大纲:
+      标题: 2. 克隆 Auto-GPT 项目到本地 
+      等级: 2   
+      
+  - 发言:
+      谁: 吴枫
+      说:  
+      - Auto-GPT 是 **GitHub** 的开源项目，点击👉<a href="https://github.com/Significant-Gravitas/Auto-GPT" target="_blank"><strong><font color=0000FF>链接</strong></font></a>到 Auto-GPT 的项目主页进行实操。
+      
+  - 图片: #github页面介绍👇
+      地址: https://res.pandateacher.com/755OAZGV1683516282291.png  
+  - 旁白: 如果不熟悉 GitHub 的使用方式，请先学习【实操案例精选--GitHub 使用教程】 #后续替换详细名称
+  - 发言:
+      谁: 吴枫
+      说:  
+      - 打开项目主页，右上角的 **Star** 是 Github 的“星”，类似社交平台的**点赞**，以 K (千)为计量单位，能最直观地反馈**开发者**们对该项目的**认可度**。
+      - 而 **Code** 则是该项目的**克隆**按钮：点击开你能看到该项目的“下载”(或克隆)方式。
+  - 图片: #github克隆👇
+      地址: https://res.pandateacher.com/CBPVG7XR1683516283312.png
+  - 发言:
+      谁: 吴枫
+      说:  
+      - |
+       * 安装了 Git 的朋友，可以通过【cd】指令**打开文件存放位置**，然后通过这段指令👇把项目克隆至本地
+       ```python
+       Clone https://github.com/Significant-Gravitas/Auto-GPT.git
+       ```
+       * 在 GitHub 教程中安装了 **Github** **Desktop** 的朋友，可以点击第二个选项【**Open with GitHub Desktop**】，快速克隆项目。
+      
+       * **没有** **Github** **账号**的朋友，可以点击 **Download** **ZIP**，直接下载项目。
+      - 我们**滑动**这个项目主页，可以看到该项目的**主体代码**👇
+  - 图片: #主要代码👇
+      地址: https://res.pandateacher.com/WVDO4KYG1683516303353.gif
+
+  - 发言:
+      谁: 吴枫
+      说:  
+      - 继续下滑，我们可以看到 **Auto-GPT** **的介绍**👇      
+
+  - 图片: #Auto介绍👇
+      地址: https://res.pandateacher.com/IXSWJVG81683516302831.png
+
+
+  - 发言:
+      谁: 吴枫
+      说:  
+      - 更下方的是 Auto-GPT 的**使用方法和相关说明**👇
+  - 图片: #使用发放和说明👇
+      地址: https://res.pandateacher.com/7F71YDAS1683516303378.gif
+
+
+  - 发言:
+      谁: 吴枫
+      说:  
+      - 点击其中的**蓝色字体**即可前往对应的使用文档，相信可以协助解决你的不少问题。
+      - 对了，克隆项目到本地后，需要将【Auto-GPT】文件夹(直接下载需要**解压**)通过 **VSCdoe** 打开👇
+  - 图片: #使用vs打开👇
+      地址: https://res.pandateacher.com/6QIILPP91683518075936.gif
+
+
+  - 大纲:
+      标题: 3. 安装项目所需模块
+      等级: 2
+  - 发言:
+      谁: 吴枫
+      说:  
+      - |
+       在 VSCode 打开文件夹后，首先需要下载第三方模块👇只需要一行代码即可搞定
+       ```python
+       pip install -r requirements.txt
+       ```
+  - 图片:
+      地址: https://res.pandateacher.com/Y29CJ49O1683516303206.png
+  - 发言:
+      谁: 吴枫
+      说:  
+      - 这里安装的其实是 Auto-GPT **尚未发布到** **Python** **官方网站的相关核心模块**，所以目前只能通过**链接 GitHub 分发包**的方式进行下载。
+      - 需要注意的是，下载时**等待的时间较长**，也容易因为**网络原因**而出现**下载错误**，此时可以**多尝试几次，直到下载成功**。
+
+  - 大纲:
+      标题: 4. 配置 API key
+      等级: 2
+  - 发言:
+      谁: 吴枫
+      说:  
+      - |
+       Auto-GPT 这个项目所需的**基础服务**主要有这几项👇
+       * **Open AI** : 提供 **GPT** 调取
+       * **Google** : 提供**搜索引擎**和 **API** 渠道
+      - 首先点击👉<a href="https://platform.openai.com/account/api-keys" target="_blank"><strong><font color=0000FF>链接</strong></font></a>进入 Open AI 的 API 界面。
+      - 注意直接使用**已经绑定支付渠道**的 Open AI 账号登录，如果没有绑定过支付渠道，可以点击👉<a href="https://platform.openai.com/account/billing/overview" target="_blank"><strong><font color=0000FF>链接</strong></font></a>先行绑定，再获取有效的 key 。
+  - 旁白: 注意：只能绑定海外支付渠道，需要自行查询解决办法
+  - 发言:
+      谁: 吴枫
+      说:  
+      - 其实我们可以直接找到**获取** **API** 的页面，然后点击【Create new secret key】👇
+  - 图片:
+      地址: https://res.pandateacher.com/QEIGAP581683516282887.png
+
+  - 发言:
+      谁: 吴枫
+      说:  
+      - |
+       复制 key 之后，在 VSCode 中找到【.env.template】这个文件。将它填入对应的位置👇
+       ```python
+       #填写演示，无需复制词条代码，在文件中找到填写即可
+       OPENAI_API_KEY =你的 key
+       ```
+  - 图片:
+      地址: https://res.pandateacher.com/H2XBMOXT1683516283389.png
+  - 旁白: 注意：填入的 Open AI key 前没有空格，也不需要加上任何引号
+  - 发言:
+      谁: 吴枫
+      说:  
+      - 你是否找到文件位置并填写成功？
+  - 单选:
+      选项:
+      - 是
+      - 否
+    
+  - 匹配:   
+      - 模式: 是
+        内容:
+          - 发言:
+              谁: 吴枫
+              说:
+              - 好的，相信你马上就会顺利运行了。
+      - 模式: 否
+        内容:
+          - 发言:
+              谁: 吴枫
+              说:
+              - |
+               如果找不到文件👇可以参考以下方式
+               * **Windows** : 单击【文件资源管理器】中的【查看】选项卡并选中【隐藏项目】框
+               * **Mac** : 快捷键【Cmd + Shift + .】
+              - 如果找不到 Open AI key 的填写位置，可以在【.env.template】文件中，按【Ctrl+F】即可搜索到相关字符。
+
+  - 发言:
+      谁: 吴枫
+      说:  
+      - 现在需要将填好 Open AI key的【.env.template】文件**复制**一份，并**改名为**【.env】，就完成 Open AI 的 API 配置了。
+  - 图片:
+      地址: https://res.pandateacher.com/B2FP8NQW1683531079546.png
+  - 发言:
+      谁: 吴枫
+      说:  
+      - 如果你想要 **Auto-GPT** 拥有**联网功能**，也可以继续进行 Google 搜索引擎的配置。
+      - 需要注意的是，调用 Google 搜索引擎**每日免费次数仅有100次**，超过用量就需给 **Google** 缴费。
+      - 你是否需要这部分的教学内容？
+  - 单选:
+      选项:
+      - 是
+      - 否
+    
+  - 匹配:   
+      - 模式: 是
+        内容:
+          - 发言:
+              谁: 吴枫
+              说:
+              - 好的，首先你需要拥有一个 **Google** **chrome** **浏览器**(可以直接在浏览器搜索下载)。
+              - 如果你没有 Google 账号，可以直接点击👉<a href="https://www.google.com/intl/zh-CN/gmail/about/" target="_blank"><strong><font color=0000FF>链接</strong></font></a>注册一个 Google 邮箱账号(无需国外手机验证)。
+              - 接下来点击👉<a href="https://console.cloud.google.com/getting-started" target="_blank"><strong><font color=0000FF>链接</strong></font></a>到 Google Cloud 管理界面。
+              - 找到【API 和服务】点击【凭据】，即可进入 API 管理界面👇
+          - 图片:
+              地址: https://res.pandateacher.com/K3EXASPR1683516282771.png
+          - 发言:
+              谁: 吴枫
+              说:
+              - 点击【创建项目】后即可获取 API 密钥👇
+          - 图片:
+              地址: https://res.pandateacher.com/1RFEIFG31683516282370.png
+          - 发言:
+              谁: 吴枫
+              说:
+              - 当然不能只有 API ，点击👉<a href="https://programmablesearchengine.google.com/controlpanel/all" target="_blank"><strong><font color=0000FF>链接</strong></font></a>创建一个**搜索引擎**。
+          - 图片: #搜索引擎
+              地址: https://res.pandateacher.com/9ROEL83F1683516303172.png
+          - 发言:
+              谁: 吴枫
+              说:
+              - 以上的 Google 密钥获取后，需要粘贴至刚刚改名的【.env】文件中👇
+          - 图片: #填写key
+              地址: https://res.pandateacher.com/LYKND3C31683532913919.png
+          - 发言:
+              谁: 吴枫
+              说:
+              - 除了取消注释，你也可以自己**新建字段**，复制下方的代码到【.env】文件中修改，并保存
+              - |
+               ```python
+               GOOGLE_API_KEY=填入Google API 凭证
+               CUSTOM_SEARCH_ENGINE_ID=填入搜索引擎 ID
+               ```
+              - 设置好 Google 服务，Auto-GPT 就具备了**联网功能**。
+
+      - 模式: 否
+        内容:
+          - 发言:
+              谁: 吴枫
+              说:
+              - 好的，其实到这里就可以直接运行 Auto-GPT 了。
+
+  - 大纲:
+      标题: 5. 运行项目文件
+      等级: 2
+  - 发言:
+      谁: 吴枫
+      说:
+      - |
+       运行指令如下👇(详情可以点击<a href="https://docs.agpt.co/usage/" target="_blank"><strong><font color=0000FF>链接</strong></font></a>查看文档)
+       * Windows 系统:
+       ```python
+       .\run.bat
+       ```
+       * Mac 系统:
+       ```python
+       ./run.sh
+       ```
+  - 图片:
+      地址: https://res.pandateacher.com/K2KEU7E71683535073769.png
+  - 发言:
+      谁: 吴枫
+      说:
+      - Auto-GPT **默认使用** ChatGPT 4.0 ，但很多朋友的 OpenAI **并没有开通** **ChatGPT** **4.0** 的使用权限。
+      - 考虑到这点，Auto-GPT 也允许我们**设定** Auto-GPT 默认使用的 **ChatGPT** **版本**。
+      - |
+       在 VSCode 打开终端后输入以下指令，可以设定默认使用版本为 **ChatGPT** **3.5**👇
+       ```python
+       python -m autogpt --gpt3only
+       ```
+      - |
+       如果你的 OpenAI 账号具备 ChatGPT 4.0 的使用权限，则可以使用下方这条指令👇
+       ```python
+       python -m autogpt --gpt4only
+       ```
+  - 图片:
+      地址: https://res.pandateacher.com/PLQTY3FZ1683538099691.png
+  - 发言:
+      谁: 吴枫
+      说:
+      - 运行后，首先需要配置好 AI **名称与角色设定**👇
+  - 图片: #配置AI名称
+      地址: https://res.pandateacher.com/RAA4DPJM1683516303139.png
+  - 发言:
+      谁: 吴枫
+      说:
+      - |
+       * **AI** **name**：**称呼**
+       * **AI** **role**：你希望这个AI扮演的**角色** (例如 A chemistry professor)
+      - 而接下来出现的 **Goals**，则是你希望它能帮你做的**事情**。
+      - 到这里，所有必要的配置都已经完成了，虽然简单，Auto-GPT 的**使用方式**还是很需要我们**主动进行学习**的。
+      - 如果你**足够有耐心去理解它**，随着你的尝试不断深入，它一定能努力做出你想要实现的效果。
+  - 撒花: 
